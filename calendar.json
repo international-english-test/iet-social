@@ -1,0 +1,437 @@
+{
+ "start": "2026-12-21",
+ "time_local": "14:00",
+ "timezone": "Europe/Istanbul",
+ "series": {
+  "mon": "CEFR Explained (one level)",
+  "tue": "Common English Mistakes",
+  "wed": "English Quiz",
+  "thu": "English for Your Career",
+  "fri": "Level vs Level",
+  "sat": "Reel (re-cut of the week's best topic)",
+  "sun": "Certificate & Trust"
+ },
+ "video_days": [
+  "mon",
+  "thu",
+  "sat"
+ ],
+ "posts": [
+  {
+   "date": "2026-12-21",
+   "series": "mon",
+   "layout": "level",
+   "slug": "what-is-c1",
+   "level": "C1",
+   "name": "ADVANCED",
+   "title": "What does *C1* really mean?",
+   "sub": "C1 is the level many universities and employers ask for. Here is what it looks like in real life.",
+   "items": [
+    "Understand long, complex texts and spot implicit meaning",
+    "Speak fluently without obviously searching for words",
+    "Use English flexibly for work, study and social life",
+    "Write clear, well-structured text on complex topics"
+   ],
+   "cta": "Take the test · about 30 min →",
+   "vo": "What does C1 really mean? At C1, you understand long, complex texts and notice implicit meaning. You speak fluently, without obviously searching for words. You use English flexibly for work, study and social life. And you write clear, well-structured text on complex subjects. Take the International English Test online, in about thirty minutes, and get your CEFR certificate.",
+   "vo_anchors": [
+    "At",
+    "You",
+    "You",
+    "And",
+    "Take"
+   ],
+   "story_quiz": {
+    "level": "B1",
+    "q": "I ___ in London since 2020.",
+    "options": [
+     "live",
+     "am living",
+     "have lived",
+     "lived"
+    ],
+    "answer": 2
+   },
+   "captions": {
+    "ig": "What does C1 really mean? 🎯 It's the level many universities and employers ask for.\n\nAt C1 you can:\n→ understand long, complex texts\n→ speak fluently without searching for words\n→ use English flexibly for work and study\n→ write clear, well-structured text\n\nIs C1 your goal? Tell us below 👇 Save this for later 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #C1English",
+    "li": "Many job ads ask for \"C1 English\". What does that mean in practice?\n\nAt C1 you understand complex texts, speak fluently without searching for words, and write clear, well-structured emails and reports.\n\nIf your CV says C1, a verifiable CEFR certificate makes it easy to prove. Link in the first comment.",
+    "x": "What does C1 English really mean? Complex texts, fluent speech, clear structured writing. Is C1 your goal? 👇\n\n#CEFR #LearnEnglish",
+    "pin": "What does C1 English mean? CEFR C1 explained"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "series": "tue",
+   "layout": "mistakes",
+   "slug": "5-common-mistakes",
+   "title": "5 mistakes even *good* speakers make",
+   "sub": "Small slips that make your English sound less natural.",
+   "items": [
+    [
+     "I am agree",
+     "I agree"
+    ],
+    [
+     "Let's discuss about it",
+     "Let's discuss it"
+    ],
+    [
+     "Explain me the plan",
+     "Explain the plan to me"
+    ],
+    [
+     "I live here since 2020",
+     "I have lived here since 2020"
+    ],
+    [
+     "I have 25 years",
+     "I am 25 years old"
+    ]
+   ],
+   "cta": "Save this for later 🔖",
+   "story_quiz": {
+    "level": "A2",
+    "q": "She ___ to work by bus every day.",
+    "options": [
+     "go",
+     "goes",
+     "going",
+     "is go"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "5 mistakes even good speakers make 👀\n\n❌ I am agree → ✅ I agree\n❌ Let's discuss about it → ✅ Let's discuss it\n❌ Explain me the plan → ✅ Explain the plan to me\n❌ I live here since 2020 → ✅ I have lived here since 2020\n❌ I have 25 years → ✅ I am 25 years old\n\nWhich one do you hear most often? 👇 Save this for later 🔖\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #EnglishMistakes #EnglishGrammar",
+    "li": "Five small mistakes that make professional English sound less polished:\n\n❌ I am agree → ✅ I agree\n❌ Let's discuss about it → ✅ Let's discuss it\n❌ Explain me the plan → ✅ Explain the plan to me\n❌ I live here since 2020 → ✅ I have lived here since 2020\n❌ I have 25 years → ✅ I am 25 years old\n\nWhich one do you hear most at work?",
+    "x": "5 mistakes even good speakers make:\n❌ I am agree → ✅ I agree\n❌ Let's discuss about it → ✅ Let's discuss it\nWhich one do you hear most? 👇 #LearnEnglish",
+    "pin": "5 common English mistakes and how to fix them"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "series": "wed",
+   "layout": "quiz",
+   "slug": "quiz-second-conditional",
+   "level": "B1",
+   "title": "Can you get this *right?*",
+   "q": "If I ___ more time, I would travel the world.",
+   "options": [
+    "have",
+    "had",
+    "will have",
+    "would have"
+   ],
+   "answer": 1,
+   "explain": "Second conditional: if + past simple, would + verb.",
+   "cta": "Answer in the comments 👇",
+   "story_quiz": {
+    "level": "B2",
+    "q": "By the time we arrived, the film ___.",
+    "options": [
+     "started",
+     "has started",
+     "had started",
+     "was start"
+    ],
+    "answer": 2
+   },
+   "captions": {
+    "ig": "Can you get this right? 🧠 (B1 level)\n\nIf I ___ more time, I would travel the world.\n\nA) have\nB) had\nC) will have\nD) would have\n\nAnswer in the comments 👇 We'll share the answer tomorrow.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #EnglishQuiz #EnglishGrammar",
+    "li": "Quick B1 grammar check ☕\n\nIf I ___ more time, I would travel the world.\nA) have  B) had  C) will have  D) would have\n\nAnswer in the comments. We'll share the answer tomorrow.",
+    "x": "B1 grammar check 🧠\nIf I ___ more time, I would travel the world.\nA) have B) had C) will have D) would have\nReply with your answer 👇 #EnglishQuiz",
+    "pin": "English grammar quiz: second conditional (B1)",
+    "answer_comment": "✅ Answer: B) had. Second conditional: if + past simple, would + verb. If I had more time, I would travel the world."
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "series": "thu",
+   "layout": "phrases",
+   "slug": "job-interview-phrases",
+   "title": "5 phrases for your next *interview*",
+   "sub": "Sound clear and confident in English.",
+   "items": [
+    [
+     "Tell me about yourself",
+     "In my current role, I'm responsible for…"
+    ],
+    [
+     "Why this job?",
+     "What attracted me to this role is…"
+    ],
+    [
+     "Your strengths?",
+     "One of my key strengths is…"
+    ],
+    [
+     "A challenge?",
+     "A situation I learnt a lot from was…"
+    ],
+    [
+     "Any questions?",
+     "Could you tell me more about the team?"
+    ]
+   ],
+   "cta": "Take the test · about 30 min →",
+   "vo": "Five phrases for your next job interview. When they say, tell me about yourself: in my current role, I'm responsible for. Why this job? What attracted me to this role is. Your strengths? One of my key strengths is. And for a challenge: a situation I learnt a lot from was. Take the International English Test online, in about thirty minutes, and get your CEFR certificate.",
+   "vo_anchors": [
+    "When",
+    "Why",
+    "Your",
+    "And",
+    "Take"
+   ],
+   "story_quiz": {
+    "level": "B1",
+    "q": "Choose the more professional reply:",
+    "options": [
+     "Yeah, sure.",
+     "Certainly, I'd be happy to.",
+     "OK whatever.",
+     "Yes yes."
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "5 phrases for your next job interview 💼\n\n• Tell me about yourself → \"In my current role, I'm responsible for…\"\n• Why this job? → \"What attracted me to this role is…\"\n• Your strengths? → \"One of my key strengths is…\"\n• A challenge? → \"A situation I learnt a lot from was…\"\n• Any questions? → \"Could you tell me more about the team?\"\n\nSave this before your next interview 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #JobInterview #BusinessEnglish",
+    "li": "Interviewing in English? Five phrases that help you sound clear and confident:\n\n• \"In my current role, I'm responsible for…\"\n• \"What attracted me to this role is…\"\n• \"One of my key strengths is…\"\n• \"A situation I learnt a lot from was…\"\n• \"Could you tell me more about the team?\"\n\nAnd if the role asks for a certain English level, a verifiable CEFR certificate shows it at a glance. Link in the first comment.",
+    "x": "Job interview in English? Try:\n\"In my current role, I'm responsible for…\"\n\"What attracted me to this role is…\"\n\"One of my key strengths is…\"\n#BusinessEnglish #JobInterview",
+    "pin": "5 English phrases for job interviews"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "series": "fri",
+   "layout": "compare",
+   "slug": "a2-vs-b1",
+   "title": "A2 or *B1?*",
+   "sub": "The step from basic to independent English.",
+   "a": {
+    "level": "A2",
+    "name": "ELEMENTARY",
+    "icon": "cart",
+    "items": [
+     "Handle simple, routine tasks like shopping",
+     "Describe your background in simple terms",
+     "Understand short, clear messages",
+     "Write short notes and simple messages"
+    ]
+   },
+   "b": {
+    "level": "B1",
+    "name": "INTERMEDIATE",
+    "icon": "plane",
+    "items": [
+     "Deal with most situations when travelling",
+     "Talk about experiences, plans and opinions",
+     "Understand the main points of clear speech",
+     "Write simple connected text on familiar topics"
+    ]
+   },
+   "foot": "Which one are you?",
+   "cta": "Take the test · about 30 min →",
+   "story_quiz": {
+    "level": "A2",
+    "q": "There ___ two books on the table.",
+    "options": [
+     "is",
+     "are",
+     "be",
+     "am"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "A2 or B1? 🤔 The step from basic to independent English.\n\nA2 → simple, routine tasks and short, clear messages.\nB1 → most travel situations, experiences and opinions, the main points of clear speech.\n\nWhich one are you? Tell us in the comments 👇 Save this for later 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #A2 #B1",
+    "li": "A2 or B1? The step from basic to independent English.\n\nA2: handles simple, routine tasks and short messages.\nB1: deals with most travel situations, talks about experiences and opinions, and follows the main points of clear speech.\n\nWhich level does your team need? Link in the first comment.",
+    "x": "A2 or B1? One step, from basic to independent English. Which one are you? 👇\n\n#CEFR #LearnEnglish",
+    "pin": "A2 or B1? CEFR levels explained"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "series": "sat",
+   "layout": "reel",
+   "slug": "reel-5-mistakes",
+   "source": "5-common-mistakes"
+  },
+  {
+   "date": "2026-12-27",
+   "series": "sun",
+   "layout": "trust",
+   "slug": "verify-certificate",
+   "title": "Check any certificate in *seconds*",
+   "sub": "Every certificate carries a unique QR code and certificate number.",
+   "items": [
+    "Scan the QR code on the certificate",
+    "See the holder's name, level and date",
+    "Confirm it on internationalenglishtest.com"
+   ],
+   "cta": "Get your CEFR certificate →"
+  },
+  {
+   "date": "2026-12-28",
+   "series": "mon",
+   "layout": "levels",
+   "slug": "six-cefr-levels",
+   "title": "The 6 CEFR levels",
+   "sub": "From A1 to C2: where are you?",
+   "cta": "Take the test · about 30 min →",
+   "video": true
+  },
+  {
+   "date": "2026-12-29",
+   "series": "tue",
+   "layout": "mistakes",
+   "slug": "make-vs-do",
+   "title": "Make or do?",
+   "sub": "Two verbs learners mix up every day."
+  },
+  {
+   "date": "2026-12-30",
+   "series": "wed",
+   "layout": "quiz",
+   "slug": "quiz-past-perfect",
+   "level": "B2",
+   "q": "By the time we arrived, the film ___.",
+   "options": [
+    "started",
+    "has started",
+    "had started",
+    "was starting"
+   ],
+   "answer": 2
+  },
+  {
+   "date": "2026-12-31",
+   "series": "thu",
+   "layout": "phrases",
+   "slug": "english-on-your-cv",
+   "title": "How to show your English on a CV",
+   "video": true
+  },
+  {
+   "date": "2027-01-01",
+   "series": "fri",
+   "layout": "compare",
+   "slug": "b2-vs-c1",
+   "title": "B2 or C1?"
+  },
+  {
+   "date": "2027-01-02",
+   "series": "sat",
+   "layout": "reel",
+   "slug": "reel-six-levels",
+   "source": "six-cefr-levels"
+  },
+  {
+   "date": "2027-01-03",
+   "series": "sun",
+   "layout": "trust",
+   "slug": "certificate-on-linkedin",
+   "title": "Add your certificate to LinkedIn"
+  },
+  {
+   "date": "2027-01-04",
+   "series": "mon",
+   "layout": "level",
+   "slug": "what-is-b2",
+   "title": "What does B2 really mean?",
+   "video": true
+  },
+  {
+   "date": "2027-01-05",
+   "series": "tue",
+   "layout": "mistakes",
+   "slug": "in-on-at-time",
+   "title": "In, on or at?"
+  },
+  {
+   "date": "2027-01-06",
+   "series": "wed",
+   "layout": "quiz",
+   "slug": "quiz-c1-vocabulary",
+   "level": "C1"
+  },
+  {
+   "date": "2027-01-07",
+   "series": "thu",
+   "layout": "phrases",
+   "slug": "work-email-phrases",
+   "title": "Polite phrases for work emails",
+   "video": true
+  },
+  {
+   "date": "2027-01-08",
+   "series": "fri",
+   "layout": "compare",
+   "slug": "a1-vs-a2",
+   "title": "A1 or A2?"
+  },
+  {
+   "date": "2027-01-09",
+   "series": "sat",
+   "layout": "reel",
+   "slug": "reel-email-phrases",
+   "source": "work-email-phrases"
+  },
+  {
+   "date": "2027-01-10",
+   "series": "sun",
+   "layout": "trust",
+   "slug": "how-the-test-works",
+   "title": "How the test works"
+  },
+  {
+   "date": "2027-01-11",
+   "series": "mon",
+   "layout": "level",
+   "slug": "what-is-a2",
+   "title": "What does A2 really mean?",
+   "video": true
+  },
+  {
+   "date": "2027-01-12",
+   "series": "tue",
+   "layout": "mistakes",
+   "slug": "false-friends",
+   "title": "False friends that trick learners"
+  },
+  {
+   "date": "2027-01-13",
+   "series": "wed",
+   "layout": "quiz",
+   "slug": "quiz-a2-present-simple",
+   "level": "A2"
+  },
+  {
+   "date": "2027-01-14",
+   "series": "thu",
+   "layout": "phrases",
+   "slug": "meeting-phrases",
+   "title": "Useful phrases for meetings",
+   "video": true
+  },
+  {
+   "date": "2027-01-15",
+   "series": "fri",
+   "layout": "compare",
+   "slug": "c1-vs-c2",
+   "title": "C1 or C2?"
+  },
+  {
+   "date": "2027-01-16",
+   "series": "sat",
+   "layout": "reel",
+   "slug": "reel-meeting-phrases",
+   "source": "meeting-phrases"
+  },
+  {
+   "date": "2027-01-17",
+   "series": "sun",
+   "layout": "trust",
+   "slug": "fluent-vs-verified",
+   "title": "\"Fluent English\" vs a verifiable CEFR level"
+  }
+ ]
+}
