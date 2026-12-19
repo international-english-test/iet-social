@@ -25,8 +25,8 @@ for k in range(1, len(starts)):
     flt.append(f"[{prev}][a{k}]xfade=transition=fade:duration={F}:offset={cuts[k-1]:.2f}[x{k}]"); prev = f"x{k}"
 n = len(starts)
 flt.append(f"[{n}]apad=pad_dur={TAIL},loudnorm=I=-15:TP=-2,aresample=48000,aformat=channel_layouts=stereo[vo]")
-# music bed at about 10% (-20 dB), faded in/out; whoosh at each card change
-flt.append(f"[{n+1}]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,volume=-21dB,afade=t=in:d=0.6,afade=t=out:st={dur-1.0:.2f}:d=1.0,aresample=48000,aformat=channel_layouts=stereo[mu]")
+# music bed about 23 dB under the voice, faded in/out; whoosh at each card change
+flt.append(f"[{n+1}]atrim=0:{dur:.2f},asetpts=PTS-STARTPTS,volume=-24dB,afade=t=in:d=0.6,afade=t=out:st={dur-1.5:.2f}:d=1.5,aresample=48000,aformat=channel_layouts=stereo[mu]")
 wh = [f"[w{k}]" for k in range(len(cuts))]
 flt.append(f"[{n+2}]volume=-12dB,aresample=48000,aformat=channel_layouts=stereo,asplit={len(cuts)}" + "".join(wh))
 for k, c in enumerate(cuts):
