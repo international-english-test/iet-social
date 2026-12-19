@@ -107,7 +107,7 @@ h1 .it{{font-family:'EB Garamond',Georgia,serif;font-style:italic;font-weight:60
 .mlist{{display:flex;flex-direction:column;gap:20px}}.mrow{{background:#fff;border-radius:20px;padding:30px 30px;display:grid;grid-template-columns:1fr 1fr;gap:20px;box-shadow:0 10px 30px -14px rgba(11,31,58,.2)}}
 .bad,.good{{display:flex;gap:12px;font-size:32px;line-height:1.3}}.bad span{{text-decoration:line-through;text-decoration-color:{RED};color:#64748B}}.good span{{font-weight:600}}
 .phrases .mrow{{grid-template-columns:1fr;gap:6px}}.ask{{font-family:'Geist Mono',monospace;font-size:22px;letter-spacing:.06em;color:{RED};text-transform:uppercase}}.say{{font-size:35px;font-weight:600;line-height:1.3}}
-.square .mrow{{padding:14px 22px;gap:4px}}.square .mlist{{gap:12px}}.square .bad,.square .good{{font-size:22px}}.square .say{{font-size:24px}}.square .ask{{font-size:16px}}
+.feed.phrases .mrow{{padding:22px 32px}}.feed.phrases .mlist{{gap:16px}}.feed.phrases .say{{font-size:32px}}.square .mrow{{padding:14px 22px;gap:4px}}.square .mlist{{gap:12px}}.square .bad,.square .good{{font-size:22px}}.square .say{{font-size:24px}}.square .ask{{font-size:16px}}
 .qcard{{background:{NAVY};color:#fff;border-radius:24px;padding:56px 52px}}.qlv{{font-family:'Geist Mono',monospace;font-size:22px;letter-spacing:.14em;color:#F4A8A8}}
 .q{{margin-top:22px;font-size:64px;font-weight:600;line-height:1.2;letter-spacing:-.02em}}
 .opts{{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:20px}}.opt{{background:#fff;border-radius:18px;padding:38px 34px;font-size:42px;display:flex;gap:18px;align-items:center;box-shadow:0 10px 30px -14px rgba(11,31,58,.2)}}
