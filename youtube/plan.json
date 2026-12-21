@@ -1,0 +1,17 @@
+{
+  "_note": "Weekly IET YouTube long videos. One episode per week, published Tuesday 17:00 Europe/Istanbul. status: queued -> built -> approved -> scheduled -> published. Approvals required for the first 4 episodes (approval_required_until_episode).",
+  "approval_required_until_episode": 4,
+  "voice": {"name": "Alistair - Clear, Neutral & Informative", "voice_id": "l30f87tf05uxyknGdDw6", "model_id": "eleven_v4", "from_episode": 2},
+  "episodes": [
+    {"n": 1, "publish": "2026-12-23", "dir": "youtube/2026-12-23-cefr-levels-explained", "type": "explainer", "keyword": "cefr levels", "title": "CEFR Levels Explained: A1, A2, B1, B2, C1, C2 (with Examples)", "status": "approved", "voice_note": "Olivia (pilot); approved as is on 21 Dec 2026"},
+    {"n": 2, "publish": "2026-12-30", "type": "mistakes", "keyword": "common english mistakes", "title": "10 Common English Mistakes (and How to Fix Them)", "status": "queued"},
+    {"n": 3, "publish": "2027-01-06", "type": "explainer", "keyword": "b2 level english", "title": "B2 Level English Explained: What You Can Do at B2 (with Examples)", "status": "queued"},
+    {"n": 4, "publish": "2027-01-13", "type": "certificate", "keyword": "english certificate online", "title": "How to Prove Your English Level with a CEFR Certificate", "status": "queued"},
+    {"n": 5, "publish": "2027-01-20", "type": "quiz", "keyword": "b2 grammar", "title": "10 Tricky B2 Grammar Questions (with Answers)", "status": "queued"},
+    {"n": 6, "publish": "2027-01-27", "type": "explainer", "keyword": "c1 level english", "title": "C1 Level English Explained: What You Can Do at C1 (with Examples)", "status": "queued"},
+    {"n": 7, "publish": "2027-02-03", "type": "mistakes", "keyword": "common grammar mistakes", "title": "10 Grammar Mistakes Even Good English Speakers Make", "status": "queued"},
+    {"n": 8, "publish": "2027-02-10", "type": "explainer", "keyword": "b1 level english", "title": "B1 Level English Explained: What You Can Do at B1 (with Examples)", "status": "queued"},
+    {"n": 9, "publish": "2027-02-17", "type": "quiz", "keyword": "c1 english vocabulary", "title": "10 C1 Vocabulary Questions (with Answers)", "status": "queued"},
+    {"n": 10, "publish": "2027-02-24", "type": "certificate", "keyword": "cefr certificate", "title": "What Is a CEFR Certificate and Who Uses It?", "status": "queued"}
+  ]
+}

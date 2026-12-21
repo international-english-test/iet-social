@@ -1,0 +1,9 @@
+0:00 Start
+0:18 What is the CEFR?
+0:52 A1 Beginner
+1:14 A2 Elementary
+1:33 B1 Intermediate
+2:10 B2 Upper intermediate
+2:34 C1 Advanced
+2:57 C2 Proficiency
+3:16 Proving your level

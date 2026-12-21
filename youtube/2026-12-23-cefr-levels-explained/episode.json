@@ -1,0 +1,32 @@
+{
+  "format": "explainer",
+  "code": "cefr_levels",
+  "title": "CEFR Levels Explained: A1, A2, B1, B2, C1, C2 (with Examples)",
+  "tag": "CEFR LEVELS EXPLAINED",
+  "thumb": {"line1": "CEFR levels", "accent": "explained", "badge": "A1 → C2 · with examples"},
+  "tags": ["CEFR levels", "CEFR levels explained", "English levels", "A1 A2 B1 B2 C1 C2", "B2 level English", "C1 level English", "B1 level English", "English certificate", "International English Test"],
+  "slides": [
+    {"type": "title", "chapter": "Start", "h": "What do *A1 to C2* really mean?", "sub": "All six CEFR levels, what you can do at each one, and a real example sentence.",
+     "vo": "Employers, universities and test sites all talk about A1, B2 or C1. But what do these levels actually mean, and what can you do at each one? In this video, we'll go through all six CEFR levels, with a real example for each."},
+    {"type": "ladder", "chapter": "What is the CEFR?", "h": "The *CEFR* scale", "sub": "Common European Framework of Reference for Languages",
+     "vo": "CEFR stands for the Common European Framework of Reference for Languages. It describes language ability on a six-level scale, from A1 to C2. It's used for English and many other languages, so a B2 in English describes the same kind of ability as a B2 in Spanish or German."},
+    {"type": "ladder", "groups": true, "h": "Three groups, *six levels*", "sub": "Basic user · Independent user · Proficient user",
+     "vo": "The six levels sit in three groups. A1 and A2 are basic users. B1 and B2 are independent users. C1 and C2 are proficient users."},
+    {"type": "level", "chapter": "A1 Beginner", "lvl": "A1", "name": "Beginner", "can": ["Introduce yourself and others", "Ask and answer simple personal questions", "Understand familiar words on signs and forms"], "ex": "Hi, I'm Ana. I'm from Brazil, and I live in São Paulo.",
+     "vo": "A1 is the beginner level. At A1, you can introduce yourself, ask and answer very simple personal questions, and understand familiar words on signs and forms, if people speak slowly and clearly. A typical A1 sentence: Hi, I'm Ana. I'm from Brazil, and I live in São Paulo."},
+    {"type": "level", "chapter": "A2 Elementary", "lvl": "A2", "name": "Elementary", "can": ["Talk about your family, job and daily routine", "Shop, order food and ask for directions", "Write short, simple notes and messages"], "ex": "Last weekend I visited my grandmother, and we cooked lunch together.",
+     "vo": "A2 is the elementary level. You can talk about your family, your job and your daily routine, handle simple everyday tasks like shopping or asking for directions, and write short, simple messages. For example: Last weekend I visited my grandmother, and we cooked lunch together."},
+    {"type": "level", "chapter": "B1 Intermediate", "lvl": "B1", "name": "Intermediate", "can": ["Deal with most situations when travelling", "Describe experiences, plans and opinions", "Understand the main points of clear speech on familiar topics"], "ex": "I'd like to change jobs, because I want to use my English more at work.",
+     "vo": "B1 is the intermediate level. You can deal with most situations when travelling, describe your experiences, plans and opinions, and give simple reasons. You understand the main points when people speak clearly about familiar topics. For example: I'd like to change jobs, because I want to use my English more at work."},
+    {"type": "cta",
+     "vo": "Quick note. If you need a verifiable CEFR certificate, the International English Test covers grammar, vocabulary, reading and listening, online, in about thirty minutes. The link is in the description. Now, on to B2."},
+    {"type": "level", "chapter": "B2 Upper intermediate", "lvl": "B2", "name": "Upper intermediate", "can": ["Understand the main ideas of complex texts", "Talk fluently and naturally with native speakers", "Explain a viewpoint with clear arguments"], "ex": "Although remote work saves time, it can make it harder for new staff to learn from colleagues.",
+     "vo": "B2 is the upper intermediate level, and it's one of the most requested levels for work and study. You can understand the main ideas of complex texts, talk fluently and naturally with native speakers, and explain a viewpoint with clear arguments. For example: Although remote work saves time, it can make it harder for new staff to learn from colleagues."},
+    {"type": "level", "chapter": "C1 Advanced", "lvl": "C1", "name": "Advanced", "can": ["Understand long, demanding texts and implied meaning", "Express ideas fluently without searching for words", "Use English flexibly for work and study"], "ex": "Had we known the figures earlier, we would have reconsidered the whole strategy.",
+     "vo": "C1 is the advanced level. You can understand long, demanding texts, including meaning that isn't stated directly. You express ideas fluently, without searching for words, and use English flexibly for social, academic and professional purposes. For example: Had we known the figures earlier, we would have reconsidered the whole strategy."},
+    {"type": "level", "chapter": "C2 Proficiency", "lvl": "C2", "name": "Proficiency", "can": ["Understand almost everything you hear or read", "Summarise information from different sources", "Express fine shades of meaning precisely"], "ex": "Her proposal, albeit ambitious, struck me as the most compelling of the three.",
+     "vo": "C2 is the highest level, proficiency. You can understand almost everything you hear or read, summarise information from different sources, and express fine shades of meaning precisely. For example: Her proposal, albeit ambitious, struck me as the most compelling of the three."},
+    {"type": "outro", "chapter": "Proving your level",
+     "vo": "So, how do you show your level? A CEFR certificate states your level in a way that employers, schools and others can check. With the International English Test, you take the test online, in about thirty minutes, and get a certificate with a QR code, so anyone can verify it. International English Test is an ALTE Associate Member. The link is in the description. Thanks for watching."}
+  ]
+}
