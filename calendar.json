@@ -251,9 +251,61 @@
   {
    "date": "2026-12-26",
    "series": "sat",
-   "layout": "reel",
+   "layout": "mistakes",
    "slug": "reel-5-mistakes",
-   "source": "5-common-mistakes"
+   "source": "5-common-mistakes",
+   "title": "Are you making *these* 5 mistakes?",
+   "sub": "Quick fixes for more natural English.",
+   "items": [
+    [
+     "I am agree",
+     "I agree"
+    ],
+    [
+     "Let's discuss about it",
+     "Let's discuss it"
+    ],
+    [
+     "Explain me the plan",
+     "Explain the plan to me"
+    ],
+    [
+     "I live here since 2020",
+     "I have lived here since 2020"
+    ],
+    [
+     "I have 25 years",
+     "I am 25 years old"
+    ]
+   ],
+   "cta": "Save this for later 🔖",
+   "voice": "pPoztmvzd5p26S3MsNrV",
+   "vo": "Are you making these five mistakes? Never say, I am agree. Just say, I agree. Instead of, let's discuss about it, say, let's discuss it. Not, explain me the plan, but, explain the plan to me. Finally, I have lived here since twenty twenty, and I am twenty-five years old. Take the International English Test online, in about thirty minutes, and get your CEFR certificate.",
+   "vo_anchors": [
+    "Never",
+    "Instead",
+    "Not",
+    "Finally",
+    "Take"
+   ],
+   "story_quiz": {
+    "level": "B1",
+    "q": "I ___ here since 2020.",
+    "options": [
+     "live",
+     "am living",
+     "have lived",
+     "lived"
+    ],
+    "answer": 2
+   },
+   "captions": {
+    "ig": "Are you making these 5 mistakes? 👀\n\n❌ I am agree → ✅ I agree\n❌ Let's discuss about it → ✅ Let's discuss it\n❌ Explain me the plan → ✅ Explain the plan to me\n❌ I live here since 2020 → ✅ I have lived here since 2020\n❌ I have 25 years → ✅ I am 25 years old\n\nSave this for later 🔖 Comment TEST and we'll send you the link.\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #EnglishMistakes #EnglishGrammar",
+    "li": "Five quick fixes for more natural English at work:\n\n❌ I am agree → ✅ I agree\n❌ Let's discuss about it → ✅ Let's discuss it\n❌ Explain me the plan → ✅ Explain the plan to me\n❌ I live here since 2020 → ✅ I have lived here since 2020\n❌ I have 25 years → ✅ I am 25 years old\n\nWant to know where your English stands? A verifiable CEFR certificate shows your level at a glance. Link in the first comment.",
+    "x": "Are you making these mistakes? 👀\n❌ I am agree → ✅ I agree\n❌ Explain me the plan → ✅ Explain the plan to me\n❌ I have 25 years → ✅ I am 25 years old\n#LearnEnglish #EnglishGrammar",
+    "pin": "5 English mistakes and quick fixes",
+    "video": "Are you making these 5 English mistakes? 👀"
+   }
   },
   {
    "date": "2026-12-27",
