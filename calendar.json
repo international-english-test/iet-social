@@ -319,7 +319,24 @@
     "See the holder's name, level and date",
     "Confirm it on internationalenglishtest.com"
    ],
-   "cta": "Get your CEFR certificate →"
+   "cta": "Get your CEFR certificate →",
+   "story_quiz": {
+    "level": "B1",
+    "q": "I'm looking forward ___ you next week.",
+    "options": [
+     "to see",
+     "to seeing",
+     "seeing",
+     "see"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "Can anyone check your English certificate? Yes, in seconds 🔍\n\nEvery International English Test certificate carries a unique QR code and certificate number.\n\n1️⃣ Scan the QR code on the certificate\n2️⃣ See the holder's name, level and date\n3️⃣ Confirm it on internationalenglishtest.com\n\nThat's why employers, universities and recruiters can trust what they see. Save this for later 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #EnglishCertificate #EnglishTest #LearnEnglish #CareerGrowth #Recruitment",
+    "li": "How do you check an English certificate in seconds?\n\nEvery International English Test certificate carries a unique QR code and certificate number:\n\n1. Scan the QR code on the certificate\n2. See the holder's name, CEFR level and date\n3. Confirm it on internationalenglishtest.com\n\nFor recruiters and HR teams, that means a verifiable CEFR level in a few clicks. Link in the first comment.",
+    "x": "Check any IET certificate in seconds: scan the QR code, see the holder's name, CEFR level and date, confirm it online. ✅\n\n#CEFR #EnglishCertificate",
+    "pin": "How to verify an English certificate in seconds (CEFR)"
+   }
   },
   {
    "date": "2026-12-28",
