@@ -1,0 +1,132 @@
+{
+ "format": "explainer",
+ "code": "common_mistakes",
+ "title": "10 Common English Mistakes (and How to Fix Them)",
+ "tag": "COMMON ENGLISH MISTAKES",
+ "campaign": "mistakes",
+ "desc_intro": "Ten common English mistakes that learners make every day, with the correct version and a short explanation for each one: agree, does/doesn't, age, explain, since, advice, married to, look forward to, the past simple and depend on.",
+ "thumb": {
+  "line1": "10 mistakes",
+  "accent": "fixed",
+  "badge": "Common English mistakes · wrong → right"
+ },
+ "tags": [
+  "common English mistakes",
+  "English mistakes",
+  "English grammar mistakes",
+  "common grammar mistakes",
+  "learn English",
+  "English grammar",
+  "British English",
+  "CEFR",
+  "International English Test"
+ ],
+ "slides": [
+  {
+   "type": "title",
+   "chapter": "Start",
+   "h": "10 common *English mistakes*",
+   "sub": "What learners often say, what to say instead, and why.",
+   "vo": "Some English mistakes are so common that even confident speakers make them every day. In this video, we'll look at ten of them. For each one, you'll see the mistake, the correct version, and a quick explanation, so you can fix it for good."
+  },
+  {
+   "type": "fix",
+   "chapter": "1. Agree",
+   "label": "MISTAKE 1 · AGREE",
+   "wrong": "I am agree with you.",
+   "right": "I agree with you.",
+   "why": "Agree is a verb, so it doesn't need am.",
+   "vo": "Let's start with agree. Many learners say: I am agree with you. But agree is already a verb, so you don't need am. Just say: I agree with you. And for the negative: I don't agree."
+  },
+  {
+   "type": "fix",
+   "chapter": "2. Does / doesn't",
+   "label": "MISTAKE 2 · DOES / DOESN'T",
+   "wrong": "She don't like coffee.",
+   "right": "She doesn't like coffee.",
+   "why": "With he, she and it in the present simple, use doesn't.",
+   "vo": "Next, the present simple with he, she and it. People often say: She don't like coffee. The correct form is: She doesn't like coffee. The same goes for questions: Does she like coffee?"
+  },
+  {
+   "type": "fix",
+   "chapter": "3. Talking about age",
+   "label": "MISTAKE 3 · AGE",
+   "wrong": "I have 25 years.",
+   "right": "I'm 25 years old.",
+   "why": "In English, you are an age. You don't have it.",
+   "vo": "Now, talking about age. In many languages, you have an age. In English, you are an age. So instead of: I have twenty-five years, say: I'm twenty-five, or: I'm twenty-five years old."
+  },
+  {
+   "type": "fix",
+   "chapter": "4. Explain",
+   "label": "MISTAKE 4 · EXPLAIN",
+   "wrong": "Can you explain me the rule?",
+   "right": "Can you explain the rule to me?",
+   "why": "Explain something to someone. Never explain someone.",
+   "vo": "This one is very common at work and in class. Can you explain me the rule? It sounds natural, but it's wrong. We explain something to someone. So say: Can you explain the rule to me?"
+  },
+  {
+   "type": "fix",
+   "chapter": "5. Since",
+   "label": "MISTAKE 5 · SINCE",
+   "wrong": "I'm living here since 2020.",
+   "right": "I've been living here since 2020.",
+   "why": "Since and for connect the past to now, so use the present perfect.",
+   "vo": "When something started in the past and is still true now, we use the present perfect, not the present continuous. So not: I'm living here since twenty twenty. Instead: I've been living here since twenty twenty, or: I've lived here since twenty twenty."
+  },
+  {
+   "type": "cta",
+   "vo": "Quick note. If you need a verifiable C-E-F-R certificate, the International English Test covers grammar, vocabulary, reading and listening, online, in about thirty minutes. The link is in the description. Now, five more mistakes."
+  },
+  {
+   "type": "fix",
+   "chapter": "6. Advice",
+   "label": "MISTAKE 6 · ADVICE",
+   "wrong": "He gave me an advice.",
+   "right": "He gave me some advice.",
+   "why": "Advice is uncountable: no a, an or plural. Say a piece of advice.",
+   "vo": "Advice is an uncountable noun, so we can't say an advice or advices. Say: He gave me some advice, or: He gave me a piece of advice. Information and furniture work the same way."
+  },
+  {
+   "type": "fix",
+   "chapter": "7. Married to",
+   "label": "MISTAKE 7 · MARRIED TO",
+   "wrong": "I'm married with an engineer.",
+   "right": "I'm married to an engineer.",
+   "why": "You are married to a person.",
+   "vo": "Here's a preposition that trips up a lot of people. You aren't married with someone. You're married to someone. So: I'm married to an engineer. And the verb is simply: She married an engineer."
+  },
+  {
+   "type": "fix",
+   "chapter": "8. Look forward to",
+   "label": "MISTAKE 8 · LOOK FORWARD TO",
+   "wrong": "I look forward to hear from you.",
+   "right": "I look forward to hearing from you.",
+   "why": "Here, to is a preposition, so the verb takes -ing.",
+   "vo": "You'll see this at the end of many emails. I look forward to hear from you. In this phrase, to is a preposition, not part of the verb, so we use the ing form: I look forward to hearing from you."
+  },
+  {
+   "type": "fix",
+   "chapter": "9. Past simple",
+   "label": "MISTAKE 9 · PAST SIMPLE",
+   "wrong": "Yesterday I have seen a great film.",
+   "right": "Yesterday I saw a great film.",
+   "why": "With a finished time, like yesterday or last week, use the past simple.",
+   "vo": "When you say exactly when something happened, like yesterday, last week or in twenty nineteen, use the past simple, not the present perfect. So: Yesterday I saw a great film. But without a time: I've seen a great film."
+  },
+  {
+   "type": "fix",
+   "chapter": "10. Depend on",
+   "label": "MISTAKE 10 · DEPEND ON",
+   "wrong": "It depends of the weather.",
+   "right": "It depends on the weather.",
+   "why": "In English, depend always goes with on.",
+   "vo": "And finally, depend. In English, we always say depend on, never depend of. So: It depends on the weather. And as a short answer, you can simply say: It depends."
+  },
+  {
+   "type": "outro",
+   "chapter": "Proving your level",
+   "vo": "So, how do you show your level of English? A C-E-F-R certificate states your level in a way that employers, schools and others can check. With the International English Test, you take the test online, in about thirty minutes, and get a certificate with a QR code, so anyone can verify it. International English Test is an ALTE Associate Member. The link is in the description. Thanks for watching."
+  }
+ ]
+}

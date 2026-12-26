@@ -27,7 +27,10 @@
       "type": "mistakes",
       "keyword": "common english mistakes",
       "title": "10 Common English Mistakes (and How to Fix Them)",
-      "status": "queued"
+      "status": "built",
+      "dir": "youtube/2026-12-30-common-english-mistakes",
+      "voice_note": "Alistair, one take per part; 3:22",
+      "length_s": 202
     },
     {
       "n": 3,
