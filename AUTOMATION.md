@@ -11,6 +11,7 @@ Everything here was approved by the owner on 20 Dec 2026. Do not ask for approva
 
 ## 1. What to do each run
 Let D = today (Istanbul). Work on D+1 and D+2.
+0. **One YouTube video every day** (owner decision, 26 Dec 2026). First check D: if no YouTube video was published today and none is scheduled for today (get_history + list_scheduled), make a Short from today's calendar entry (section 3) and schedule it for YouTube only, today at 17:00, or 90 minutes from now if that is later. Never leave a day without a YouTube video, and never schedule two YouTube videos for one day.
 1. Read `calendar.json`. For each of D+1, D+2: if its jobs already exist in `list_scheduled` (match by date + title/campaign slug), skip it. Otherwise produce and schedule it (sections 2–4).
 2. If a calendar entry is only a stub (missing title, items, captions, etc.), write the full content first (section 5), save it into `calendar.json`.
 3. If D−1 was a quiz day (`layout: quiz`), post its `captions.answer_comment` as a comment on yesterday's quiz feed post on Instagram and Facebook (and LinkedIn if it was posted there). Find the post IDs via get_history / get_status of yesterday's feed job. Use create_comment with confirmed: true (owner approved this permanently). Only once: check the post's comments first.
@@ -27,7 +28,12 @@ Let D = today (Istanbul). Work on D+1 and D+2.
   - Any other unknown layout: pick the closest supported layout and rewrite the content to fit it.
 
 ## 3. Video days
-Video if the entry has `vo` (calendar `video: true` → write `vo` and `vo_anchors`). Always video on Mon, Thu and Sat.
+A video is made every day (calendar `video: true` → write `vo` and `vo_anchors`). Where it goes:
+- **Mon, Thu, Sat:** all video platforms, as in section 4.
+- **Tue, Fri, Sun:** YouTube only (Shorts). The other platforms keep their photo posts and stories, unchanged.
+- **Wed:** the weekly long video is that day's YouTube video. Read `youtube/plan.json` (read only): if the episode with `publish` = that date has status `scheduled` or `published`, make no Short. If it does not, make a YouTube-only Short from the quiz entry. Decide this on the run the day before, not two days before.
+- Always go by the `publish` date in `youtube/plan.json`: if a long video is ever planned for another weekday, that day needs no Short on YouTube.
+Anchors by layout (always 5): level, mistakes, phrases = items 1–4 (a fifth item is spoken with the fourth), then "Take". Compare = level 1, level 2, two comparison lines, then "Take". Trust = steps 1–3, a closing line, then "Take". Quiz = question, options B, C, D, then "Take"; ask viewers to comment their answer and do not say the answer.
 1. Voice by content type (owner decision: different voice per content type):
    | Content | Voice | voice_id |
    |---|---|---|
@@ -42,16 +48,16 @@ Video if the entry has `vo` (calendar `video: true` → write `vo` and `vo_ancho
 4. `python3 tools/tighten.py vo.mp3 words.json vo_fast.mp3 words_fast.json 1.15 0.18` (target 23–27 s).
 5. `python3 tools/video.py posts/<date>-<slug> tools/out/<slug>/vo_fast.mp3 tools/out/<slug>/words_fast.json <anchors comma-separated>` (needs video_story_s0..s5.png from render; music bed −24 dB and whooshes are built in).
 6. Check 3 stills of the mp4 (ffmpeg -ss … -frames:v 1) before scheduling.
-7. If audio download or transcription fails: skip the video for that day, schedule the photo posts, mention it in the final summary.
+7. If audio download or transcription fails: try once more. If it fails again, schedule the photo posts and send the owner a short Turkish message, because that day would have no YouTube video. The next run tries again (section 1, step 0).
 
 ## 4. Schedule (upload_photos / upload_video, scheduledDate + timezone Europe/Istanbul)
 Media URLs: `https://raw.githubusercontent.com/international-english-test/iet-social/<commit-sha>/posts/<date>-<slug>/<file>` (commit SHA, not `main`, to avoid CDN cache).
 UTM: `https://internationalenglishtest.com/english-level-test/?utm_source=<platform>&utm_medium=organic_social&utm_campaign=<slug_with_underscores>` — utm_source must be the real platform (instagram, facebook, linkedin, pinterest, tiktok, youtube, x).
 | Time | Job | Platforms | Media | Text |
 |---|---|---|---|---|
-| 14:00 | Feed | instagram, facebook, linkedin, x, pinterest | feed_4x5.png (x: square_1x1.png if allowed in one job, else feed) | per-platform titles from `captions` (ig, li, x, pin). LinkedIn and Facebook: test link goes in `linkedin_first_comment` / `facebook_first_comment` ("Take the test (about 30 min) → <utm url>"), never in the post text. Pinterest: `pinterest_board_id`, `pinterest_link` = utm url. |
+| 14:00 | Feed | instagram, facebook, linkedin, x, pinterest | feed_4x5.png (x: square_1x1.png if allowed in one job, else feed) | per-platform titles from `captions` (ig, li, x, pin). LinkedIn and Facebook: test link goes in `linkedin_first_comment` / `facebook_first_comment` ("Take the test (about 30 min) → <utm url>"), never in the post text. Pinterest: always send its own description of at most 500 characters (the Instagram caption is too long and the post fails), `pinterest_board_id`, `pinterest_link` = utm url. |
 | 14:05 | Story | instagram, facebook (media_type STORIES) | story_9x16.png | title = post title without asterisks |
-| 14:10 | Video (video days) | tiktok, instagram (REELS), youtube (Shorts, categoryId 27, public), facebook (REELS), pinterest | short_9x16.mp4 | short hook title + hashtags per platform; description with the utm link of that platform |
+| 14:10 | Video (Mon, Thu, Sat: all listed platforms · Tue, Fri, Sun: youtube only) | tiktok, instagram (REELS), youtube (Shorts, categoryId 27, public), facebook (REELS), pinterest | short_9x16.mp4 | short hook title + hashtags per platform; description with the utm link of that platform |
 | 19:00 | Story quiz | instagram, facebook (STORIES) | storyquiz_9x16.png | title "Daily quiz" |
 After scheduling, verify with list_scheduled that every job exists with the right time.
 

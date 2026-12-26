@@ -13,8 +13,12 @@
  },
  "video_days": [
   "mon",
+  "tue",
+  "wed",
   "thu",
-  "sat"
+  "fri",
+  "sat",
+  "sun"
  ],
  "posts": [
   {
@@ -336,7 +340,8 @@
     "li": "How do you check an English certificate in seconds?\n\nEvery International English Test certificate carries a unique QR code and certificate number:\n\n1. Scan the QR code on the certificate\n2. See the holder's name, CEFR level and date\n3. Confirm it on internationalenglishtest.com\n\nFor recruiters and HR teams, that means a verifiable CEFR level in a few clicks. Link in the first comment.",
     "x": "Check any IET certificate in seconds: scan the QR code, see the holder's name, CEFR level and date, confirm it online. ✅\n\n#CEFR #EnglishCertificate",
     "pin": "How to verify an English certificate in seconds (CEFR)"
-   }
+   },
+   "video": true
   },
   {
    "date": "2026-12-28",
@@ -401,7 +406,8 @@
    "layout": "mistakes",
    "slug": "make-vs-do",
    "title": "Make or do?",
-   "sub": "Two verbs learners mix up every day."
+   "sub": "Two verbs learners mix up every day.",
+   "video": true
   },
   {
    "date": "2026-12-30",
@@ -416,7 +422,8 @@
     "had started",
     "was starting"
    ],
-   "answer": 2
+   "answer": 2,
+   "video": true
   },
   {
    "date": "2026-12-31",
@@ -431,21 +438,24 @@
    "series": "fri",
    "layout": "compare",
    "slug": "b2-vs-c1",
-   "title": "B2 or C1?"
+   "title": "B2 or C1?",
+   "video": true
   },
   {
    "date": "2027-01-02",
    "series": "sat",
    "layout": "reel",
    "slug": "reel-six-levels",
-   "source": "six-cefr-levels"
+   "source": "six-cefr-levels",
+   "video": true
   },
   {
    "date": "2027-01-03",
    "series": "sun",
    "layout": "trust",
    "slug": "certificate-on-linkedin",
-   "title": "Add your certificate to LinkedIn"
+   "title": "Add your certificate to LinkedIn",
+   "video": true
   },
   {
    "date": "2027-01-04",
@@ -460,14 +470,16 @@
    "series": "tue",
    "layout": "mistakes",
    "slug": "in-on-at-time",
-   "title": "In, on or at?"
+   "title": "In, on or at?",
+   "video": true
   },
   {
    "date": "2027-01-06",
    "series": "wed",
    "layout": "quiz",
    "slug": "quiz-c1-vocabulary",
-   "level": "C1"
+   "level": "C1",
+   "video": true
   },
   {
    "date": "2027-01-07",
@@ -482,21 +494,24 @@
    "series": "fri",
    "layout": "compare",
    "slug": "a1-vs-a2",
-   "title": "A1 or A2?"
+   "title": "A1 or A2?",
+   "video": true
   },
   {
    "date": "2027-01-09",
    "series": "sat",
    "layout": "reel",
    "slug": "reel-email-phrases",
-   "source": "work-email-phrases"
+   "source": "work-email-phrases",
+   "video": true
   },
   {
    "date": "2027-01-10",
    "series": "sun",
    "layout": "trust",
    "slug": "how-the-test-works",
-   "title": "How the test works"
+   "title": "How the test works",
+   "video": true
   },
   {
    "date": "2027-01-11",
@@ -511,14 +526,16 @@
    "series": "tue",
    "layout": "mistakes",
    "slug": "false-friends",
-   "title": "False friends that trick learners"
+   "title": "False friends that trick learners",
+   "video": true
   },
   {
    "date": "2027-01-13",
    "series": "wed",
    "layout": "quiz",
    "slug": "quiz-a2-present-simple",
-   "level": "A2"
+   "level": "A2",
+   "video": true
   },
   {
    "date": "2027-01-14",
@@ -533,21 +550,24 @@
    "series": "fri",
    "layout": "compare",
    "slug": "c1-vs-c2",
-   "title": "C1 or C2?"
+   "title": "C1 or C2?",
+   "video": true
   },
   {
    "date": "2027-01-16",
    "series": "sat",
    "layout": "reel",
    "slug": "reel-meeting-phrases",
-   "source": "meeting-phrases"
+   "source": "meeting-phrases",
+   "video": true
   },
   {
    "date": "2027-01-17",
    "series": "sun",
    "layout": "trust",
    "slug": "fluent-vs-verified",
-   "title": "\"Fluent English\" vs a verifiable CEFR level"
+   "title": "\"Fluent English\" vs a verifiable CEFR level",
+   "video": true
   }
  ]
 }

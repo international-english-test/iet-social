@@ -1,7 +1,7 @@
 # IET YouTube long videos — weekly runbook
 
 Separate from the daily social plan. **Never edit AUTOMATION.md, calendar.json or the daily scheduled task.**
-YouTube only, Upload-Post profile `default` (channel @internationalenglishleveltest). One video per week, published **Tuesday 17:00 Europe/Istanbul**.
+YouTube only, Upload-Post profile `default` (channel @internationalenglishleveltest). One video per week, published at **17:00 Europe/Istanbul on the `publish` date in `youtube/plan.json`** (a Wednesday). The daily Shorts leave that day free for it, so never move the video to another day.
 
 ## Decisions (Yuce, 21 Dec 2026)
 - Goal: views, showing up in search, informative. Four types, rotated by `youtube/plan.json`: `explainer` (a level or the CEFR), `mistakes` (common mistakes, wrong → right), `quiz` (score-free questions with answers), `certificate` (how to prove your level, QR verification).
