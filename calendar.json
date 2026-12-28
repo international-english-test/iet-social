@@ -448,15 +448,36 @@
    "series": "wed",
    "layout": "quiz",
    "slug": "quiz-past-perfect",
-   "level": "B2",
-   "q": "By the time we arrived, the film ___.",
+   "level": "B1",
+   "title": "Which one is *right?*",
+   "q": "I couldn't get in because I ___ my keys at home.",
    "options": [
-    "started",
-    "has started",
-    "had started",
-    "was starting"
+    "have left",
+    "had left",
+    "was leaving",
+    "am leaving"
    ],
-   "answer": 2
+   "answer": 1,
+   "explain": "Past perfect: had + past participle, for the earlier of two past actions.",
+   "cta": "Answer in the comments 👇",
+   "story_quiz": {
+    "level": "B2",
+    "q": "He's used to ___ up early.",
+    "options": [
+     "get",
+     "getting",
+     "got",
+     "gets"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "Which one is right? 🧠 (B1 level)\n\nI couldn't get in because I ___ my keys at home.\n\nA) have left\nB) had left\nC) was leaving\nD) am leaving\n\nAnswer in the comments 👇 We'll share the answer tomorrow.\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #EnglishQuiz #EnglishGrammar",
+    "li": "Quick B1 grammar check ☕\n\nI couldn't get in because I ___ my keys at home.\nA) have left  B) had left  C) was leaving  D) am leaving\n\nAnswer in the comments. We'll share the answer tomorrow.",
+    "x": "B1 grammar check 🧠\nI couldn't get in because I ___ my keys at home.\nA) have left B) had left C) was leaving D) am leaving\nReply with your answer 👇 #EnglishQuiz",
+    "pin": "English grammar quiz: past perfect (B1). I couldn't get in because I ___ my keys at home. A) have left B) had left C) was leaving D) am leaving. Comment your answer, then check your level with the International English Test online in about 30 minutes.",
+    "answer_comment": "✅ Answer: B) had left. Past perfect (had + past participle) shows the earlier of two past actions. I couldn't get in because I had left my keys at home."
+   }
   },
   {
    "date": "2026-12-31",
