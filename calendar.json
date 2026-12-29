@@ -484,8 +484,60 @@
    "series": "thu",
    "layout": "phrases",
    "slug": "english-on-your-cv",
-   "title": "How to show your English on a CV",
-   "video": true
+   "title": "How to show your *English* on a CV",
+   "video": true,
+   "sub": "Clear wording that recruiters understand at a glance.",
+   "items": [
+    [
+     "Name your level",
+     "English: C1 (CEFR)"
+    ],
+    [
+     "Add your proof",
+     "CEFR certificate (verifiable online)"
+    ],
+    [
+     "Show real use",
+     "Presented monthly reports in English"
+    ],
+    [
+     "Swap vague words",
+     "B2 (upper intermediate)"
+    ],
+    [
+     "Stay consistent",
+     "The same level on your CV and LinkedIn"
+    ]
+   ],
+   "cta": "Take the test · about 30 min →",
+   "vo": "How to show your English on a CV. First, name your level: English, C1, on the CEFR scale. Next, add your proof: a certificate that can be verified online. Then, show real use, like presenting reports in English. Finally, swap vague words for a clear level, and keep it the same on LinkedIn. Take the International English Test online, in about thirty minutes, and get your CEFR certificate.",
+   "vo_anchors": [
+    "First",
+    "Next",
+    "Then",
+    "Finally",
+    "Take"
+   ],
+   "voice": "Charlotte – Warm, Clear British RP (pLbOPegmoa1zxRcFjAVP)",
+   "story_quiz": {
+    "level": "B1",
+    "q": "I'm responsible ___ the team's budget.",
+    "options": [
+     "of",
+     "for",
+     "to",
+     "with"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "How to show your English on a CV 📄\n\n1. Name your level → \"English: C1 (CEFR)\"\n2. Add your proof → a CEFR certificate with a verification link\n3. Show real use → \"Presented monthly reports in English\"\n4. Swap vague words → \"B2 (upper intermediate)\" instead of \"good English\"\n5. Stay consistent → the same level on your CV and LinkedIn\n\nA clear level is easier for recruiters to read than an adjective. Save this for your next application 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #CVTips #BusinessEnglish",
+    "li": "Does your CV say \"good English\" or \"fluent\"? Here is a clearer way to show it:\n\n1. Name your level: English: C1 (CEFR).\n2. Add your proof: a CEFR certificate with a verification link.\n3. Show real use: \"Presented monthly reports in English.\"\n4. Swap vague words for a level: \"B2 (upper intermediate)\".\n5. Stay consistent: the same level on your CV and your LinkedIn profile.\n\nA shared scale makes it easier for recruiters to see the English a role needs and the English you bring. Link in the first comment.",
+    "x": "Showing your English on a CV? 📄\n✅ English: C1 (CEFR)\n✅ A certificate with a verification link\n✅ Real examples: \"Presented monthly reports in English\"\nClearer than \"good English\" 👇 #CVTips #BusinessEnglish",
+    "pin": "How to show your English level on a CV: name your CEFR level (for example, English: C1), add a CEFR certificate with a verification link, show real use at work, swap vague words like \"good English\" for a level, and keep your CV and LinkedIn consistent. Take the International English Test online in about 30 minutes and get a verifiable CEFR certificate.",
+    "video_hook": "Show your English on a CV in 25 seconds 📄",
+    "video_desc": "Five quick tips to show your English level clearly on a CV. Take the International English Test online in about 30 minutes and get a verifiable CEFR certificate"
+   }
   },
   {
    "date": "2027-01-01",
