@@ -591,9 +591,58 @@
   {
    "date": "2027-01-02",
    "series": "sat",
-   "layout": "reel",
+   "layout": "phrases",
    "slug": "reel-six-levels",
-   "source": "six-cefr-levels"
+   "source": "six-cefr-levels",
+   "title": "Where are *you* on the scale?",
+   "sub": "Six CEFR levels in three groups: basic, independent and proficient.",
+   "items": [
+    [
+     "A1 · A2 · Basic user",
+     "Everyday phrases and simple, routine tasks"
+    ],
+    [
+     "B1 · Independent user",
+     "Travel, experiences, plans and opinions"
+    ],
+    [
+     "B2 · Independent user",
+     "Talk with fluency and follow detailed texts"
+    ],
+    [
+     "C1 · C2 · Proficient user",
+     "Complex texts and precise, flexible English"
+    ]
+   ],
+   "cta": "Save this for later 🔖",
+   "voice": "David – Deep Documentary Narrator (jvcMcno3QtjOzGtfpjoI)",
+   "vo": "Where are you on the CEFR scale? Start with A1 and A2: everyday phrases and simple, routine tasks. At B1, you handle travel, experiences and opinions. At B2, you talk fluently and follow detailed texts. And at C1 and C2, you work with complex texts and use English precisely. Take the International English Test online, in about thirty minutes, and get your CEFR certificate.",
+   "vo_anchors": [
+    "Start",
+    "At",
+    "At",
+    "And",
+    "Take"
+   ],
+   "story_quiz": {
+    "level": "B1",
+    "q": "If it rains tomorrow, we ___ at home.",
+    "options": [
+     "stay",
+     "will stay",
+     "would stay",
+     "stayed"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "Where are you on the CEFR scale? 📊\n\n→ A1 · A2: basic user. Everyday phrases and simple, routine tasks.\n→ B1: independent user. Travel, experiences, plans and opinions.\n→ B2: independent user. Fluent conversation and detailed texts.\n→ C1 · C2: proficient user. Complex texts and precise, flexible English.\n\nTell us your level below 👇 Comment TEST and we'll send you the link.\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #CEFRLevels #EnglishReels",
+    "li": "Six CEFR levels, three groups:\n\nBasic user (A1, A2): everyday phrases and simple, routine tasks.\nIndependent user (B1, B2): from travel and opinions to fluent conversation and detailed texts.\nProficient user (C1, C2): complex texts and precise, flexible English.\n\nKnowing your level makes it easier to plan your next step at work or in study. Link in the first comment.",
+    "x": "Where are you on the CEFR scale? 📊\nA1 · A2 basic → B1 · B2 independent → C1 · C2 proficient\nReply with your level 👇 #CEFR #LearnEnglish",
+    "pin": "Where are you on the CEFR scale? The six CEFR levels in three groups: A1 and A2 (basic user), B1 and B2 (independent user), C1 and C2 (proficient user). Find out what each level means in real life, then take the International English Test online in about 30 minutes and get a verifiable CEFR certificate.",
+    "video_hook": "Where are you on the CEFR scale? 📊",
+    "video_desc": "A1 to C2 in three groups: basic, independent and proficient. Take the International English Test online in about 30 minutes and get a verifiable CEFR certificate"
+   }
   },
   {
    "date": "2027-01-03",
