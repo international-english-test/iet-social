@@ -649,7 +649,32 @@
    "series": "sun",
    "layout": "trust",
    "slug": "certificate-on-linkedin",
-   "title": "Add your certificate to LinkedIn"
+   "title": "Add your certificate to *LinkedIn*",
+   "sub": "Show recruiters your verifiable CEFR level.",
+   "items": [
+    "Open Licenses & certifications on your profile",
+    "Add your CEFR level and certificate number",
+    "Paste your verification link as the URL"
+   ],
+   "cta": "Get your CEFR certificate →",
+   "story_quiz": {
+    "level": "A2",
+    "q": "She's really good ___ languages.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "with"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "Your English level deserves a place on your LinkedIn profile 💼\n\nA verifiable CEFR certificate shows your level in one line, and anyone can check it.\n\n1️⃣ Profile → Add section → Licenses & certifications\n2️⃣ Name: International English Test – CEFR B2 (your level). Credential ID: your certificate number\n3️⃣ Credential URL: your certificate's verification link\n\nDone. Your level now sits next to your experience, ready to be checked in seconds. Save this for later 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #EnglishCertificate #LinkedInTips #CareerGrowth #EnglishTest #JobSearch",
+    "li": "Is your English level on your LinkedIn profile?\n\nA verifiable CEFR certificate fits neatly into Licenses & certifications:\n\n1. Profile → Add section → Licenses & certifications\n2. Name: International English Test – CEFR (your level). Credential ID: your certificate number\n3. Credential URL: your certificate's verification link\n\nRecruiters and HR teams can then confirm your level in a few clicks. Link in the first comment.",
+    "x": "Put your English level on LinkedIn 💼 Add your IET certificate under Licenses & certifications, with your certificate number as the Credential ID and your verification link as the URL.\n\n#CEFR #LinkedInTips",
+    "pin": "How to add your English certificate to LinkedIn (CEFR)",
+    "pin_desc": "Show your English level on LinkedIn in three steps: open Licenses & certifications on your profile, add your CEFR level with your certificate number as the Credential ID, then paste your certificate's verification link as the Credential URL. Take the International English Test online in about 30 minutes and get a verifiable CEFR certificate."
+   }
   },
   {
    "date": "2027-01-04",
