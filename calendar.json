@@ -681,8 +681,47 @@
    "series": "mon",
    "layout": "level",
    "slug": "what-is-b2",
-   "title": "What does B2 really mean?",
-   "video": true
+   "title": "What does *B2* really mean?",
+   "video": true,
+   "level": "B2",
+   "name": "UPPER INTERMEDIATE",
+   "sub": "B2 is a common goal for study, work and life abroad. Here is what it looks like in real life.",
+   "items": [
+    "Follow the main ideas of complex texts in your field",
+    "Talk fluently and spontaneously, without strain",
+    "Write clear, detailed text on a wide range of subjects",
+    "Explain your view and weigh up the pros and cons"
+   ],
+   "cta": "Take the test · about 30 min →",
+   "voice": "David – Deep Documentary Narrator (jvcMcno3QtjOzGtfpjoI)",
+   "vo": "What does B2 really mean? At B2, you follow the main ideas of complex texts, including in your own field. You talk fluently and spontaneously, without strain. You write clear, detailed text on a wide range of subjects. And you explain your view, weighing up the pros and cons. Take the International English Test online, in about thirty minutes, and get your CEFR certificate.",
+   "vo_anchors": [
+    "At",
+    "You",
+    "You",
+    "And",
+    "Take"
+   ],
+   "story_quiz": {
+    "level": "B2",
+    "q": "I wish I ___ more time to study.",
+    "options": [
+     "have",
+     "had",
+     "would have",
+     "having"
+    ],
+    "answer": 1
+   },
+   "captions": {
+    "ig": "What does B2 really mean? 🎯 It's a common goal for study, work and life abroad.\n\nAt B2 you can:\n→ follow the main ideas of complex texts\n→ talk fluently and spontaneously\n→ write clear, detailed text on many subjects\n→ explain your view and weigh up the pros and cons\n\nIs B2 your goal? Tell us below 👇 Save this for later 🔖\n\nTake the International English Test online in about 30 minutes and get a verifiable CEFR certificate. Link in bio.\n\n#CEFR #LearnEnglish #EnglishLevel #EnglishTest #B2English",
+    "li": "\"B2 English\" appears in many job ads and university entry requirements. What does it look like in practice?\n\nAt B2 you follow the main ideas of complex texts, including technical discussions in your field, take part in conversations fluently and spontaneously, and write clear, detailed emails and reports.\n\nA verifiable CEFR certificate makes your B2 easy to prove. Link in the first comment.",
+    "x": "What does B2 English really mean? Complex texts, fluent conversation, clear detailed writing. Is B2 your goal? 👇\n\n#CEFR #LearnEnglish",
+    "pin": "What does B2 English mean? CEFR B2 explained",
+    "pin_desc": "What does B2 English mean? At CEFR B2 (upper intermediate) you understand the main ideas of complex texts, talk fluently and spontaneously, write clear, detailed text on a wide range of subjects and explain your point of view. Take the International English Test online in about 30 minutes and get a verifiable CEFR certificate.",
+    "video_hook": "What does B2 really mean? 🎯",
+    "video_desc": "B2 in real life: complex texts, fluent conversation, clear writing and explaining your view. Take the International English Test online in about 30 minutes and get a verifiable CEFR certificate"
+   }
   },
   {
    "date": "2027-01-05",
